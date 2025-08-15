@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puzzles – Aru</title><meta name="theme-color" content="#6366f1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="styles.css">
+</head><body>
+<header><div class="title">✨ Aru</div><nav>
+<a href="index.html">Home</a><a href="math.html">Math</a><a href="reading.html">Reading</a>
+<a href="puzzles.html">Puzzles</a><a href="game.html">Game</a><a href="progress.html">Progress</a><a href="settings.html">Settings</a>
+<a class="primary btn-install hidden">Install</a><button id="btn-sound" class="btn" title="Toggle sound">🔊</button><button id="btn-music" class="btn" title="Toggle music">▶️</button>
+</nav></header>
+<main>
+<div class="row" style="gap:8px;margin-bottom:8px"><div style="font-weight:800;font-size:18px">Puzzles</div></div>
+<div class="card">
+  <h3>Memory Match</h3>
+  <div class="row" style="margin-bottom:8px;justify-content:space-between"><div class="muted">Flip to match pairs</div><div class="row"><span>Moves: <b id="moves">0</b></span><button id="mem-reset" class="btn">↻</button></div></div>
+  <div id="board" class="board"></div>
+</div>
+<div class="grid">
+  <div class="card">
+    <h3>Sliding 4×4</h3>
+    <div class="row" style="margin-bottom:8px;justify-content:space-between"><div class="muted">Arrange 1 to 15</div><div class="row"><span>Moves: <b id="smoves">0</b></span><button id="slide-reset" class="btn">↻</button></div></div>
+    <div id="slide-board" class="board"></div>
+  </div>
+  <div class="card">
+    <h3>Word Scramble</h3>
+    <div id="scramble" class="big" style="letter-spacing:6px">ARU</div>
+    <div class="row" style="justify-content:center;gap:8px"><input id="guess" type="text" placeholder="your answer"><button id="check" class="btn primary">Check</button><button id="new" class="btn">New</button><button id="ai-word" class="btn">AI word</button></div>
+    <div id="ai-word-out" class="muted" style="margin-top:8px"></div>
+  </div>
+</div><div class="footer">Works offline. Data stays on this device.</div></main>
+<script src="aru.js"></script>
+</body></html>

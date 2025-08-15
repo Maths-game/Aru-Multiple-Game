@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings – Aru</title><meta name="theme-color" content="#6366f1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="styles.css">
+</head><body>
+<header><div class="title">✨ Aru</div><nav>
+<a href="index.html">Home</a><a href="math.html">Math</a><a href="reading.html">Reading</a>
+<a href="puzzles.html">Puzzles</a><a href="game.html">Game</a><a href="progress.html">Progress</a><a href="settings.html">Settings</a>
+<a class="primary btn-install hidden">Install</a><button id="btn-sound" class="btn" title="Toggle sound">🔊</button><button id="btn-music" class="btn" title="Toggle music">▶️</button>
+</nav></header>
+<main>
+<div class="card">
+  <div class="grid">
+    <div><div class="muted">Child's name</div><input id="child-name" type="text" placeholder="Aru"/></div>
+    <div class="muted">Toggle sound 🔊 and music ▶️ in the header.</div>
+    <div><button class="btn btn-install hidden">Install App</button></div>
+    <div class="muted">All data stays on this device using local storage.</div>
+  </div>
+</div>
+<div class="card" style="margin-top:12px">
+  <h3>Google AI (optional)</h3>
+  <div class="muted">Paste your Google Generative AI API key to enable AI features (reading sentence ideas, new puzzle words). The key will be saved only on this device.</div>
+  <div class="ai-box">
+    <input id="ai-key" type="text" placeholder="AIza... (your API key)" style="min-width:280px">
+    <button id="save-settings" class="btn primary">Save</button>
+  </div>
+</div><div class="footer">Works offline. Data stays on this device.</div></main>
+<script src="aru.js"></script>
+</body></html>
